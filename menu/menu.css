@@ -22,17 +22,17 @@ body {
     width: 100%;
     height: 100%;
     pointer-events: none;
-    opacity: 0.15;
+    opacity: 0.25; /* Increased opacity slightly to make bigger memes more visible */
 }
 
 .tech-meme {
     position: absolute;
-    padding: 12px 24px;
+    padding: 16px 32px; /* Increased padding */
     border-radius: 8px;
-    font-size: 1rem;
-    font-weight: 600;
-    color: #000000;
-    text-shadow: none;
+    font-size: 1.5rem; /* Increased font size */
+    font-weight: 700;
+    color: #000000; /* Explicitly black */
+    text-shadow: 0 2px 4px rgba(255, 255, 255, 0.8); /* Added subtle shadow for readability on colored bg */
 }
 
 .meme-1 { top: 8%; left: 6%; }
@@ -49,8 +49,8 @@ body {
 }
 
 .continue-button {
-    padding: 18px 48px;
-    font-size: 1.25rem;
+    padding: 24px 60px; /* Reduced padding */
+    font-size: 1.8rem; /* Reduced font size */
     font-weight: 700;
     color: #000000;
     background: linear-gradient(135deg, #ffffff, #f0f0f0);
@@ -78,7 +78,7 @@ body {
 .github-username {
     display: block;
     margin-top: 16px;
-    font-size: 1rem;
+    font-size: 1.4rem; /* Reduced font size */
     font-weight: 600;
     color: #000000;
     text-align: center;
@@ -86,12 +86,12 @@ body {
 
 @media (max-width: 768px) {
     .continue-button {
-        padding: 14px 36px;
-        font-size: 1.1rem;
+        padding: 20px 50px;
+        font-size: 1.5rem;
     }
     
     .tech-meme {
-        font-size: 0.9rem;
-        padding: 10px 20px;
+        font-size: 1.2rem;
+        padding: 12px 24px;
     }
 }

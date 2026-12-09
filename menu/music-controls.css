@@ -1,0 +1,225 @@
+.music-controls-block {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 12px 16px;
+    border-radius: 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(5px);
+    z-index: 100;
+}
+
+.music-control-btn {
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 50%;
+    background: #8b5cf6;
+    color: white;
+    font-size: 1.2rem;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.music-control-btn:hover {
+    transform: scale(1.1);
+    background: #7c3aed;
+}
+
+.music-control-btn:focus {
+    outline: 2px solid #000;
+    outline-offset: 2px;
+}
+
+.music-control-btn:active {
+    transform: scale(0.95);
+}
+
+#stop-btn {
+    background: #ff6b6b;
+}
+
+#stop-btn:hover {
+    background: #ee5253;
+}
+
+/* Next Song Button Specifics */
+.next-btn {
+    background: #8b5cf6;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: none;
+    color: white;
+    font-size: 1.2rem;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.next-btn:hover {
+    transform: scale(1.1);
+    background: #7c3aed;
+}
+
+.next-btn:focus {
+    outline: 2px solid #000;
+    outline-offset: 2px;
+}
+
+.next-btn:active {
+    transform: scale(0.95);
+}
+
+.volume-container {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.volume-slider {
+    -webkit-appearance: none;
+    width: 100px;
+    height: 6px;
+    background: #ddd;
+    border-radius: 3px;
+    outline: none;
+    cursor: pointer;
+}
+
+.volume-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 18px;
+    height: 18px;
+    background: #fff;
+    border: 2px solid #8b5cf6;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: transform 0.1s;
+}
+
+.volume-slider::-webkit-slider-thumb:hover {
+    transform: scale(1.2);
+}
+
+.volume-slider::-moz-range-thumb {
+    width: 18px;
+    height: 18px;
+    background: #fff;
+    border: 2px solid #8b5cf6;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+/* Playlist Menu */
+.playlist-menu {
+    position: absolute;
+    bottom: 60px;
+    right: 20px;
+    width: 200px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    padding: 8px;
+    display: none; /* Hidden by default */
+    flex-direction: column;
+    gap: 4px;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.playlist-menu.show {
+    display: flex;
+}
+
+.playlist-item {
+    padding: 6px 10px;
+    cursor: pointer;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    color: #333;
+    transition: background-color 0.2s;
+}
+
+.playlist-item:hover {
+    background: rgba(139, 92, 246, 0.1);
+}
+
+.playlist-item.active {
+    background: rgba(139, 92, 246, 0.2);
+    font-weight: bold;
+}
+
+.volume-container {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.volume-slider {
+    -webkit-appearance: none;
+    width: 100px;
+    height: 6px;
+    background: #ddd;
+    border-radius: 3px;
+    outline: none;
+    cursor: pointer;
+}
+
+.volume-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 18px;
+    height: 18px;
+    background: #fff;
+    border: 2px solid #8b5cf6;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: transform 0.1s;
+}
+
+.volume-slider::-webkit-slider-thumb:hover {
+    transform: scale(1.2);
+}
+
+.volume-slider::-moz-range-thumb {
+    width: 18px;
+    height: 18px;
+    background: #fff;
+    border: 2px solid #8b5cf6;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .music-controls-block {
+        bottom: 10px;
+        right: 10px;
+        padding: 10px 12px;
+        gap: 8px;
+    }
+
+    .music-control-btn {
+        width: 32px;
+        height: 32px;
+        font-size: 1rem;
+    }
+
+    .volume-slider {
+        width: 80px;
+    }
+    
+    .playlist-menu {
+        width: 160px;
+        bottom: 50px;
+        right: 10px;
+    }
+}

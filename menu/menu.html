@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Menu</title>
     <link rel="stylesheet" href="menu.css">
+    <link rel="stylesheet" href="music-controls.css">
 </head>
 <body>
     <div class="background-memes">
@@ -22,6 +23,20 @@
         <span class="github-username">@TrueAdamKael</span>
     </div>
 
+    <!-- Music Controls Block -->
+    <div id="music-controls" class="music-controls-block">
+        <button id="play-pause-btn" class="music-control-btn" aria-label="Play/Pause Music">▶</button>
+        <button id="stop-btn" class="music-control-btn" aria-label="Stop Music">■</button>
+        
+        <!-- Playlist Menu -->
+        <div id="playlist-menu" class="playlist-menu"></div>
+
+        <div class="volume-container">
+            <input type="range" id="volume-slider" class="volume-slider" min="0" max="100" value="50" aria-label="Music Volume">
+        </div>
+    </div>
+
     <script src="menu.js" defer></script>
+    <script src="music-controls.js" defer></script>
 </body>
 </html>
